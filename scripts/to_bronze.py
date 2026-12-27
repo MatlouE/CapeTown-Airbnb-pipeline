@@ -14,7 +14,7 @@ BATCH_SIZE = 100_000
 
 dataset, snapshot = sys.argv[1], sys.argv[2]
 bucket = os.environ["RAW_BUCKET"]
-session = boto3.Session(profile_name=os.environ.get("AWS_PROFILE_NAME"))
+session = boto3.Session(profile_name=os.environ.get("AWS_PROFILE_NAME", "pipeline"))
 s3 = session.client("s3")
 
 suffix = f"inside_airbnb/{dataset}/city=cape-town/snapshot_date={snapshot}"

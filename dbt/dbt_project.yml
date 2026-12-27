@@ -1,0 +1,9 @@
+name: capetown_airbnb
+version: "1.0.0"
+profile: capetown_airbnb
+model-paths: ["models"]
+
+models:
+  capetown_airbnb:
+    +materialized: table
+    
