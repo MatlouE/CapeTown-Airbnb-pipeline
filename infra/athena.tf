@@ -2,7 +2,7 @@ resource "aws_athena_workgroup" "airbnb" {
   name = "capetown-airbnb"
 
   configuration {
-    enforce_workgroup_configuration = true
+    enforce_workgroup_configuration = false
 
     bytes_scanned_cutoff_per_query = 10737418240 # 10 GB
 
