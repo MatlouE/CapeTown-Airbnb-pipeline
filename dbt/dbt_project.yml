@@ -6,4 +6,3 @@ model-paths: ["models"]
 models:
   capetown_airbnb:
     +materialized: table
-    
